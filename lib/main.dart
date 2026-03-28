@@ -1,6 +1,4 @@
 import 'package:flutter/material.dart';
-//import "\social_media_app\lib\screens\home_screen.dart"; // 👈 Home screen import
-import 'screens/home_screen.dart';
 void main() {
   runApp(const MyApp());
 }
